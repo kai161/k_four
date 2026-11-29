@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.kai.hotsearch-finance-daily</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/kai/kimi/run_daily.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/kai/kimi</string>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>9</integer>
+        <key>Minute</key>
+        <integer>17</integer>
+    </dict>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOME</key>
+        <string>/Users/kai</string>
+        <key>PATH</key>
+        <string>/Users/kai/.npm-global/bin:/opt/miniconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>TZ</key>
+        <string>Asia/Shanghai</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/Users/kai/kimi/logs/launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/kai/kimi/logs/launchd.error.log</string>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>ThrottleInterval</key>
+    <integer>60</integer>
+</dict>
+</plist>
